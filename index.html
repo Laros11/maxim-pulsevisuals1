@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С днём рождения, Максим!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:
+        radial-gradient(circle at 20% 20%, #552080 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #32105e 0%, transparent 40%),
+        #080610;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    padding: 55px 30px;
+    border: 1px solid rgba(180, 100, 255, .25);
+    border-radius: 28px;
+    background: rgba(20, 13, 35, .85);
+    box-shadow: 0 0 80px rgba(135, 40, 255, .15);
+    animation: appear 1s ease;
+}
+
+.tag {
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 30px;
+    background: rgba(155, 75, 255, .15);
+    color: #c99aff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #fff, #c17aff, #ff83d5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    color: #bdb3ce;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.line {
+    height: 1px;
+    width: 80%;
+    margin: 35px auto;
+    background: linear-gradient(90deg, transparent, #a34cff, transparent);
+}
+
+.gift {
+    padding: 30px 20px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #241238, #32164b);
+    border: 1px solid rgba(190, 110, 255, .3);
+}
+
+.gift h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #d9a8ff;
+}
+
+.gift p {
+    color: #c3b5d3;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.download {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 15px 27px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #8738ed, #c13de8);
+    box-shadow: 0 5px 25px rgba(160, 55, 255, .3);
+    transition: .3s;
+}
+
+.download:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 35px rgba(160, 55, 255, .5);
+}
+
+footer {
+    margin-top: 30px;
+    color: #746985;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <div class="tag">SPECIAL GREETING</div>
+
+    <h1>С днём рождения, Максим!</h1>
+
+    <p class="description">
+        Максим, поздравляю тебя! Желаю побольше ярких моментов,
+        крутых достижений, удачи во всех начинаниях и
+        исполнения самых больших желаний.
+        Пусть каждый день приносит что-то новое и интересное!
+    </p>
+
+    <div class="line"></div>
+
+    <section class="gift">
+        <h2>🎁 Твой подарок</h2>
+
+        <p>
+            Специально для тебя — PulseVisuals!
+            Надеюсь, подарок тебе понравится.
+        </p>
+
+        <a class="download"
+           href="PulseCosmetics-1.21.11-with-FabricAPI.zip"
+           download>
+           Скачать PulseVisuals
+        </a>
+    </section>
+
+    <footer>
+        MADE WITH ❤️ FOR MAXIM
+        <br><br>
+        PulseVisuals
+    </footer>
+
+</main>
+
+</body>
+</html>
