@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<title>Для Максима — PulseVisuals</title>
+<style>
+:root{color-scheme:dark;--bg:#090914;--muted:#aaa9c2;--violet:#9b72ff;--pink:#ff70c8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#34205d 0,transparent 48%),radial-gradient(ellipse at 90% 55%,#20103c 0,transparent 35%),var(--bg);color:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+nav{max-width:1100px;margin:auto;padding:24px 26px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;letter-spacing:.12em;font-size:13px;color:#ddd5ff}.brand span{color:var(--violet)}
+.pill{border:1px solid #ffffff20;background:#ffffff0a;padding:9px 14px;border-radius:999px;color:#d7d1ed;font-size:12px}
+main{max-width:1000px;margin:auto;padding:70px 22px 90px;text-align:center}
+.eyebrow{color:#c2aaff;text-transform:uppercase;letter-spacing:.23em;font-size:11px;font-weight:700}
+h1{font-size:clamp(52px,11vw,104px);line-height:.98;letter-spacing:-.075em;margin:22px 0 18px;font-weight:850}
+.gradient{background:linear-gradient(100deg,#fff 10%,#c6a8ff 48%,#ff9cdb 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:590px;margin:0 auto;color:#b9b6ce;font-size:clamp(15px,2vw,18px);line-height:1.75}
+.glow{width:180px;height:180px;margin:42px auto 32px;border-radius:50%;background:radial-gradient(circle,#b68aff55 0, #8a4dff18 42%,transparent 70%);display:grid;place-items:center;position:relative}
+.gift{font-size:72px;filter:drop-shadow(0 0 24px #b77bff);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:white;font-weight:750;padding:15px 23px;border-radius:14px;background:linear-gradient(110deg,#8155f5,#bd59d9);box-shadow:0 12px 40px #8a4dff38;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 48px #a45cff60}
+section{max-width:820px;margin:95px auto 0;text-align:left}
+.section-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#a98cff;font-weight:800}
+h2{font-size:clamp(30px,5vw,46px);letter-spacing:-.045em;margin:12px 0 15px}
+.message{color:#c5c1d7;line-height:1.8;font-size:16px;max-width:690px}
+.card{margin-top:26px;border:1px solid #ffffff18;border-radius:26px;padding:clamp(22px,5vw,38px);background:linear-gradient(135deg,#ffffff0e,#ffffff04);box-shadow:0 25px 90px #0005;backdrop-filter:blur(16px);position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;width:220px;height:220px;right:-100px;top:-120px;background:#9a63ff38;filter:blur(55px);pointer-events:none}
+.product-top{display:flex;align-items:center;gap:16px}
+.logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,#8c5aff,#e06bc6);font-weight:900;font-size:23px;box-shadow:0 8px 28px #a15cff55}
+.product-name{font-size:23px;font-weight:800}.sub{color:#a8a4bd;font-size:13px;margin-top:4px}
+.desc{color:#c3bfd4;line-height:1.7;margin:23px 0}
+.download{width:100%;cursor:pointer;border:0;font:inherit}
+.note{font-size:12px;color:#928da8;line-height:1.6;margin:14px 0 0}
+footer{text-align:center;color:#716d83;font-size:12px;margin-top:80px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+.confetti{position:fixed;top:-12px;width:7px;height:12px;border-radius:2px;pointer-events:none;z-index:5;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(max-width:600px){nav{padding:18px}.pill{font-size:10px}main{padding-top:48px}section{margin-top:72px}.product-top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<nav><div class="brand">PULSE<span>VISUALS</span></div><div class="pill">A LITTLE SURPRISE FOR YOU</div></nav>
+<main>
+  <div class="eyebrow">особенный момент · особенный человек</div>
+  <h1>Максим,<br><span class="gradient">это для тебя.</span></h1>
+  <p class="lead">Пусть впереди будет больше крутых моментов, ярких идей, удачи и поводов улыбаться. Этот небольшой сюрприз — специально для тебя.</p>
+  <div class="glow"><div class="gift">🎁</div></div>
+  <a class="btn" href="#gift">Посмотреть подарок <span>↘</span></a>
+
+  <section class="reveal">
+    <div class="section-label">несколько слов</div>
+    <h2>Только вперёд. Только лучше.</h2>
+    <p class="message">Максим, желаю тебе не останавливаться на достигнутом, находить возможности там, где другие видят преграды, и всегда оставаться собой. Пусть каждый новый день приносит что-нибудь классное!</p>
+  </section>
+
+  <section id="gift" class="reveal">
+    <div class="section-label">твой сюрприз</div>
+    <h2>И кое-что ещё.</h2>
+    <div class="card">
+      <div class="product-top">
+        <div class="logo">P</div>
+        <div><div class="product-name">PulseVisuals</div><div class="sub">Подарок для Максима</div></div>
+      </div>
+      <p class="desc">Здесь лежит твой подарок. Нажми на кнопку ниже, чтобы скачать архив PulseCosmetics.</p>
+      <a class="btn download" href="PulseCosmetics-1.21.11-with-FabricAPI.zip" download>↓ &nbsp; Скачать подарок</a>
+      <p class="note">Файл предоставлен в формате ZIP-архива. Это не APK-файл.</p>
+    </div>
+  </section>
+  <footer>Сделано с хорошими пожеланиями · PulseVisuals</footer>
+</main>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function confetti(){const colors=['#a77aff','#ff80ce','#70d9ff','#f7d77a'];for(let i=0;i<42;i++){const p=document.createElement('i');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.background=colors[i%colors.length];p.style.animationDuration=(3+Math.random()*3)+'s';p.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),7000)}}
+setTimeout(confetti,500);
+</script>
+</body></html>
