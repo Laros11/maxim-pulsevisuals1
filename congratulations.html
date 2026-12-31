@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поздравление | MAXIM</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 50% 30%, #48206b, transparent 50%),
+        #080610;
+    color: white;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292039;
+}
+
+.logo {
+    color: #c17aff;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #bdb3ce;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c17aff;
+}
+
+main {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 25px;
+    text-align: center;
+    animation: appear 1s ease;
+}
+
+.tag {
+    color: #c17aff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 70px);
+    background: linear-gradient(90deg, white, #c17aff, #ff83d5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
+}
+
+.message {
+    background: rgba(25, 16, 40, .9);
+    border: 1px solid #59347b;
+    border-radius: 22px;
+    padding: 40px 30px;
+    box-shadow: 0 0 60px #8738ed22;
+}
+
+.message p {
+    color: #c8bdd6;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.signature {
+    color: #d5a1ff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 27px;
+    background: linear-gradient(90deg, #8738ed, #c13de8);
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px #8738ed66;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #746985;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .message {
+        padding: 30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">MAXIM.</div>
+
+    <div>
+        <a href="index.html">Главная</a>
+        <a href="congratulations.html">Поздравление</a>
+        <a href="memories.html">Воспоминания</a>
+        <a href="gift.html">Подарок</a>
+    </div>
+</nav>
+
+<main>
+
+    <div class="tag">A SPECIAL MESSAGE</div>
+
+    <h1>С днём рождения, Максим!</h1>
+
+    <section class="message">
+
+        <p>
+            Максим, поздравляю тебя с этим особенным днём!
+        </p>
+
+        <p>
+            Желаю тебе огромного счастья, крепкого здоровья,
+            настоящих друзей, удачи и успехов во всех начинаниях.
+        </p>
+
+        <p>
+            Пусть впереди будет много крутых событий,
+            незабываемых моментов и возможностей.
+            Никогда не переставай двигаться к своим целям!
+        </p>
+
+        <p>
+            Пусть каждый новый день приносит что-то хорошее,
+            а все задуманные планы постепенно становятся реальностью.
+        </p>
+
+        <div class="signature">
+            С наилучшими пожеланиями ❤️
+        </div>
+
+    </section>
+
+    <a href="gift.html" class="button">
+        Перейти к подарку →
+    </a>
+
+</main>
+
+<footer>
+    MADE WITH LOVE FOR MAXIM · PULSEVISUALS
+</footer>
+
+</body>
+</html>
