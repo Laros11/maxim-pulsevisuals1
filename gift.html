@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подарок | PulseVisuals</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 50% 35%, #512078, transparent 50%),
+        #080610;
+    color: white;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292039;
+}
+
+.logo {
+    color: #c17aff;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #bdb3ce;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c17aff;
+}
+
+main {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.tag {
+    color: #c17aff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    background: linear-gradient(90deg, white, #c17aff, #ff83d5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #aaa0ba;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.product {
+    margin-top: 45px;
+    padding: 45px 25px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #241238, #32164b);
+    border: 1px solid #70429a;
+    box-shadow: 0 0 70px #8738ed22;
+}
+
+.product h2 {
+    font-size: 35px;
+    color: #d9a8ff;
+    margin-bottom: 15px;
+}
+
+.product p {
+    color: #c3b5d3;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.version {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 20px;
+    background: #ffffff12;
+    color: #d5a1ff;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.download {
+    display: inline-block;
+    padding: 16px 30px;
+    background: linear-gradient(90deg, #8738ed, #c13de8);
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.download:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px #8738ed66;
+}
+
+.back {
+    display: block;
+    margin-top: 30px;
+    color: #c17aff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #746985;
+    font-size: 12px;
+    border-top: 1px solid #292039;
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">MAXIM.</div>
+
+    <div>
+        <a href="index.html">Главная</a>
+        <a href="congratulations.html">Поздравление</a>
+        <a href="memories.html">Воспоминания</a>
+        <a href="gift.html">Подарок</a>
+    </div>
+</nav>
+
+<main>
+
+    <div class="tag">YOUR SPECIAL GIFT</div>
+
+    <h1>PulseVisuals</h1>
+
+    <p class="description">
+        Максим, это твой специальный подарок!
+        Надеюсь, он тебе понравится.
+    </p>
+
+    <section class="product">
+
+        <div class="version">MINECRAFT · 1.21.11</div>
+
+        <h2>PulseVisuals</h2>
+
+        <p>
+            Специальный архив с PulseVisuals.
+            Скачивай, устанавливай и наслаждайся!
+        </p>
+
+        <a
+        class="download"
+        href="PulseCosmetics-1.21.11-with-FabricAPI.zip"
+        download>
+            Скачать подарок ↓
+        </a>
+
+    </section>
+
+    <a href="index.html" class="back">
+        ← Вернуться на главную
+    </a>
+
+</main>
+
+<footer>
+    MADE WITH LOVE FOR MAXIM · PULSEVISUALS
+</footer>
+
+</body>
+</html>
