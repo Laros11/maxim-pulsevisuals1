@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>С днём рождения, Максим!</title>
+<title>MAXIM | PulseVisuals</title>
 
 <style>
 * {
@@ -13,116 +13,144 @@
 }
 
 body {
-    min-height: 100vh;
     font-family: Arial, sans-serif;
+    background: #080610;
     color: white;
-    background:
-        radial-gradient(circle at 20% 20%, #552080 0%, transparent 35%),
-        radial-gradient(circle at 80% 80%, #32105e 0%, transparent 40%),
-        #080610;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 25px;
-    overflow-x: hidden;
+    min-height: 100vh;
 }
 
-.container {
-    width: 100%;
-    max-width: 750px;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292039;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #c17aff;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #bdb3ce;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c17aff;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 55px 30px;
-    border: 1px solid rgba(180, 100, 255, .25);
-    border-radius: 28px;
-    background: rgba(20, 13, 35, .85);
-    box-shadow: 0 0 80px rgba(135, 40, 255, .15);
-    animation: appear 1s ease;
+    padding: 30px 20px;
+    background:
+        radial-gradient(circle at 50% 40%,
+        rgba(130, 45, 220, .22),
+        transparent 55%);
 }
 
 .tag {
-    display: inline-block;
-    padding: 9px 17px;
-    border-radius: 30px;
-    background: rgba(155, 75, 255, .15);
-    color: #c99aff;
-    font-size: 13px;
-    letter-spacing: 2px;
+    color: #c17aff;
+    letter-spacing: 4px;
+    font-size: 12px;
     margin-bottom: 25px;
 }
 
 h1 {
-    font-size: clamp(38px, 8vw, 65px);
-    margin-bottom: 20px;
-    background: linear-gradient(90deg, #fff, #c17aff, #ff83d5);
+    font-size: clamp(45px, 9vw, 85px);
+    background: linear-gradient(90deg, white, #c17aff, #ff83d5);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
 }
 
-.description {
-    color: #bdb3ce;
+.hero p {
+    color: #aaa0ba;
     font-size: 17px;
     line-height: 1.7;
     max-width: 550px;
-    margin: 0 auto;
 }
 
-.line {
-    height: 1px;
-    width: 80%;
-    margin: 35px auto;
-    background: linear-gradient(90deg, transparent, #a34cff, transparent);
-}
-
-.gift {
-    padding: 30px 20px;
-    border-radius: 20px;
-    background: linear-gradient(135deg, #241238, #32164b);
-    border: 1px solid rgba(190, 110, 255, .3);
-}
-
-.gift h2 {
-    font-size: 28px;
-    margin-bottom: 12px;
-    color: #d9a8ff;
-}
-
-.gift p {
-    color: #c3b5d3;
-    line-height: 1.6;
-    margin-bottom: 22px;
-}
-
-.download {
+.button {
     display: inline-block;
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    padding: 15px 27px;
-    border-radius: 12px;
+    margin-top: 35px;
+    padding: 16px 30px;
     background: linear-gradient(90deg, #8738ed, #c13de8);
-    box-shadow: 0 5px 25px rgba(160, 55, 255, .3);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
     transition: .3s;
 }
 
-.download:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 35px rgba(160, 55, 255, .5);
+.button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px #8738ed66;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 950px;
+    margin: auto;
+    padding: 30px 20px 70px;
+}
+
+.card {
+    background: #171020;
+    border: 1px solid #352044;
+    border-radius: 18px;
+    padding: 28px;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #a34cff;
+}
+
+.card h2 {
+    color: #d5a1ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaa0ba;
+    line-height: 1.5;
+    font-size: 14px;
 }
 
 footer {
-    margin-top: 30px;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #292039;
     color: #746985;
     font-size: 12px;
 }
 
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
     }
-    to {
-        opacity: 1;
-        transform: translateY(0);
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
     }
 }
 </style>
@@ -130,43 +158,58 @@ footer {
 
 <body>
 
-<main class="container">
+<nav>
+    <div class="logo">MAXIM.</div>
 
-    <div class="tag">SPECIAL GREETING</div>
+    <div>
+        <a href="index.html">Главная</a>
+        <a href="congratulations.html">Поздравление</a>
+        <a href="memories.html">Воспоминания</a>
+        <a href="gift.html">Подарок</a>
+    </div>
+</nav>
 
-    <h1>С днём рождения, Максим!</h1>
+<section class="hero">
 
-    <p class="description">
-        Максим, поздравляю тебя! Желаю побольше ярких моментов,
-        крутых достижений, удачи во всех начинаниях и
-        исполнения самых больших желаний.
-        Пусть каждый день приносит что-то новое и интересное!
+    <div class="tag">SPECIAL WEBSITE FOR MAXIM</div>
+
+    <h1>HELLO, MAXIM.</h1>
+
+    <p>
+        Добро пожаловать на особенный сайт,
+        созданный специально для тебя.
+        Здесь тебя ждут поздравление,
+        воспоминания и кое-что интересное.
     </p>
 
-    <div class="line"></div>
+    <a href="congratulations.html" class="button">
+        Открыть поздравление →
+    </a>
 
-    <section class="gift">
-        <h2>🎁 Твой подарок</h2>
+</section>
 
-        <p>
-            Специально для тебя — PulseVisuals!
-            Надеюсь, подарок тебе понравится.
-        </p>
+<section class="cards">
 
-        <a class="download"
-           href="PulseCosmetics-1.21.11-with-FabricAPI.zip"
-           download>
-           Скачать PulseVisuals
-        </a>
-    </section>
+    <a href="congratulations.html" class="card">
+        <h2>01 / Поздравление</h2>
+        <p>Особенные слова и пожелания для тебя.</p>
+    </a>
 
-    <footer>
-        MADE WITH ❤️ FOR MAXIM
-        <br><br>
-        PulseVisuals
-    </footer>
+    <a href="memories.html" class="card">
+        <h2>02 / Воспоминания</h2>
+        <p>Моменты, которые хочется сохранить.</p>
+    </a>
 
-</main>
+    <a href="gift.html" class="card">
+        <h2>03 / Подарок</h2>
+        <p>Твой специальный подарок от PulseVisuals.</p>
+    </a>
+
+</section>
+
+<footer>
+    MADE WITH LOVE FOR MAXIM · PULSEVISUALS
+</footer>
 
 </body>
 </html>
